@@ -1,0 +1,8 @@
+{
+  "name": "Pia Consumo",
+  "description": "Modern minimalist personal portfolio website for an Information Technology student and aspiring software developer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
